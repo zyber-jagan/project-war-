@@ -1,0 +1,73 @@
+.donation-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: var(--bg-secondary);
+}
+.donation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  border-color: var(--border-hover);
+}
+.org-name {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+.region-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  background: var(--bg-tertiary);
+  border-radius: 50px;
+  color: var(--text-secondary);
+}
+.org-desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+.transparency-metrics {
+  background: rgba(0,0,0,0.2);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+.transparency-metrics h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.5px;
+}
+.metric-row {
+  margin-bottom: 0.5rem;
+}
+.metric-row:last-child {
+  margin-bottom: 0;
+}
+.donate-btn {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--accent-bluish);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.donate-btn:hover {
+  background: var(--accent-vibrant);
+}
+.warning-banner {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: var(--radius-md);
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--cred-low);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
